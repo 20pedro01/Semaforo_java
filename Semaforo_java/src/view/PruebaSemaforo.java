@@ -47,7 +47,7 @@ public class PruebaSemaforo extends JFrame {
 		fondoInicio.setBounds(0, 0, getWidth(), getHeight());
 
 		ImageIcon imageIcon = new ImageIcon(
-				"/img/fondo_inicio.png");
+				"img/fondo_inicio.png");
 
 		addComponentListener(new ComponentAdapter() {
 			@Override
@@ -66,7 +66,7 @@ public class PruebaSemaforo extends JFrame {
 
 		JLabel nombreBoton = new JLabel();
 		nombreBoton.setIcon(new ImageIcon(
-				"/img/iniciar.png"));
+				"img/iniciar.png"));
 		botonInicio.add(nombreBoton);
 		painel.add(botonInicio);
 
@@ -109,7 +109,7 @@ public class PruebaSemaforo extends JFrame {
 		fondo.setBounds(0, 0, getWidth(), getHeight());
 
 		ImageIcon fondoimageIcon = new ImageIcon(
-				"/img/fondo.png");
+				"img/fondo.png");
 		addComponentListener(new ComponentAdapter() {
 			@Override
 			public void componentResized(ComponentEvent e) {
@@ -151,7 +151,7 @@ public class PruebaSemaforo extends JFrame {
 
 		// Redimensionar la imagen
 		ImageIcon imageIcon = new ImageIcon(
-				"/img/fondo_inicio.png");
+				"img/fondo_inicio.png");
 		Image img = imageIcon.getImage();
 		Image resizedImg = img.getScaledInstance(width, height, Image.SCALE_SMOOTH);
 		fondoInicio.setIcon(new ImageIcon(resizedImg));
@@ -162,7 +162,7 @@ public class PruebaSemaforo extends JFrame {
 		int width = getWidth();
 		int height = getHeight();
 		ImageIcon imageIcon = new ImageIcon(
-				"/img/fondo.png");
+				"img/fondo.png");
 		Image img = imageIcon.getImage();
 		Image resizedImg = img.getScaledInstance(width, height, Image.SCALE_SMOOTH);
 		fondo.setIcon(new ImageIcon(resizedImg));
