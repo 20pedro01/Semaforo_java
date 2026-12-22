@@ -1,0 +1,15 @@
+# Variables de entorno
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Cachés y compilados
+__pycache__/
+*.pyc
+*.pyo
+*.class
